@@ -1,0 +1,10 @@
+# Sensitive project-specific context files
+.claude/context/woqod-background.md
+.claude/context/woqod-standards.md
+
+# Memory (personal, not for sharing)
+.claude/projects/
+
+# OS
+Thumbs.db
+.DS_Store
